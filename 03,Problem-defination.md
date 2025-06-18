@@ -8,7 +8,7 @@
 | 6  | Speed of machine                         | 4-5 objects per minute    |           | Yes      |            |
 | 7  | Indicates sorting completion?            | Yes                       |           | Yes      |            |
 | 8  | Handles one object at a time?            | Yes                       |           | Yes      |            |
-| 9  | Sorts by size?                           | Yes                       |           | Yes      |            |
+| 9  |                           |                     |           |    |            |
 |10  | Should it be lightweight?                | Yes                       | Yes       |          |            |
 |11  | Should it be durable?                    | Yes                       | Yes       |          |            |
 |12  | Is it safe to use?                       | Yes                       | Yes       |          |            |
