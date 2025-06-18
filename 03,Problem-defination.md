@@ -38,4 +38,4 @@ Design an semi automatic metal-sorting machine that is user-friendly, lightweigh
 
 FINAL DEFINATION
 
-Design an semi automatic metal-sorting machine that is user-friendly, lightweight, durable, and safe , and also process sorting 4-5 per minute, and also process sorting 4-5 per minute. It should be within 35 cm × 40 cm, weigh 2-4 kg, and cost under ₹4000.
+Design an semi automatic metal-sorting machine that is user-friendly, lightweight, durable, and safe , and also process sorting 4-5 per minute, and also process sorting 4-5 per minute. It should be within 35 cm × 40 cm, weigh 2-4 kg, and cost under ₹4000.The machine must sort objects by size, handle one by one,  place them in designated bins & indicate completion.
