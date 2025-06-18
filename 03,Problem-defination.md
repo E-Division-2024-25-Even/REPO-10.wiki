@@ -32,10 +32,10 @@ Design an automatic size-sorting machine that is user-friendly, lightweight, dur
 
 VERSION 2
 
-Design an automatic size-sorting machine that is user-friendly, lightweight, durable, and safe , and also process sorting 4-5 per minute. It should be within 35 cm × 40 cm, weigh 2-4 kg, and cost under ₹4000.
+Design an semi automatic metal-sorting machine that is user-friendly, lightweight, durable, and safe , and also process sorting 4-5 per minute. It should be within 35 cm × 40 cm, and cost under ₹4000.
  
 
 
 FINAL DEFINATION
 
-Design an automatic size-sorting machine that is user-friendly, lightweight, durable, and safe , and also process sorting 4-5 per minute. Design an automatic size-sorting machine that is user-friendly, lightweight, durable, and safe , and also process sorting 4-5 per minute. It should be within 35 cm × 40 cm, weigh 2-4 kg, and cost under ₹4000.
+Design an semi automatic metal-sorting machine that is user-friendly, lightweight, durable, and safe , and also process sorting 4-5 per minute, and also process sorting 4-5 per minute. It should be within 35 cm × 40 cm, weigh 2-4 kg, and cost under ₹4000.
