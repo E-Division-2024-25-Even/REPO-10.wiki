@@ -26,7 +26,7 @@
 
 VERSION 1
 
-Design an semi automatic size-sorting machine that is user-friendly, lightweight, durable, and safe.
+Design an semi automatic metal-sorting machine that is user-friendly, lightweight, durable, and safe.
 
 
 
